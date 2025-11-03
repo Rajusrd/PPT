@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marinedge - Technical & Commercial Evaluation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+        }
+        .slide-deck {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding: 40px 0;
+            align-items: center;
+        }
+        .slide {
+            width: 90%;
+            max-width: 1000px;
+            height: 562.5px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 40px 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        .slide-footer {
+            position: absolute;
+            bottom: 20px;
+            right: 60px;
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+        .slide-header {
+            color: #1e3a8a;
+            font-weight: 700;
+            border-bottom: 2px solid #93c5fd;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .text-marinedge-blue {
+            color: #1e3a8a;
+        }
+        .bg-marinedge-blue {
+            background-color: #1e3a8a;
+        }
+        .text-marinedge-teal {
+            color: #0d9488;
+        }
+        .bg-marinedge-teal {
+            background-color: #0d9488;
+        }
+        .ppt-download-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+        .ppt-download-btn {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        .ppt-download-btn:hover {
+            background-color: #0d9488;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="ppt-download-container">
+    <button id="download-ppt" class="ppt-download-btn">Download as PPT</button>
+</div>
+
+<div class="slide-deck">
+
+    <!-- Slide 1: Title Slide -->
+    <div id="slide-1" class="slide flex flex-col justify-center items-start">
+        <h1 class="text-5xl font-extrabold text-marinedge-blue mb-4">
+            Load Testing and Certification of 250-Ton Crane – Mumbai Port
+        </h1>
+        <h2 class="text-3xl font-light text-gray-700 mb-12">
+            Technical & Commercial Evaluation Report
+        </h2>
+        
+        <div class="mt-auto pt-8 border-t border-gray-200 w-full">
+            <p class="text-xl text-gray-800 font-medium">Prepared by:</p>
+            <p class="text-2xl font-semibold text-marinedge-teal">Procurement & Technical Evaluation Team</p>
+            <p class="text-lg text-gray-600">Marinedge Solutions Pte Ltd</p>
+            <p class="mt-4 text-gray-500">Date: 03 November 2025</p>
+        </div>
+        
+        <div class="slide-footer">1/8</div>
+    </div>
+
+    <!-- Slide 2: Objective -->
+    <div id="slide-2" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">1. Project Objective</h2>
+        
+        <p class="text-xl text-gray-700 mb-8">
+            To evaluate quotations for the Load Testing and Certification of a 250-Ton Crane at Mumbai Port and recommend the most suitable vendor.
+        </p>
+
+        <ul class="space-y-4 text-2xl font-medium text-gray-800 list-none pl-0">
+            <li class="flex items-start">
+                <span class="text-marinedge-teal mr-3 text-3xl">•</span>
+                Evaluate based on <strong>Technical Compliance</strong>
+            </li>
+            <li class="flex items-start">
+                <span class="text-marinedge-teal mr-3 text-3xl">•</span>
+                Determine <strong>Commercial Competitiveness</strong>
+            </li>
+            <li class="flex items-start">
+                <span class="text-marinedge-teal mr-3 text-3xl">•</span>
+                Assess <strong>Certification Credibility</strong> (International standards)
+            </li>
+            <li class="flex items-start">
+                <span class="text-marinedge-teal mr-3 text-3xl">•</span>
+                Confirm <strong>Mobilization Capability</strong> (Speed and Logistics)
+            </li>
+        </ul>
+        
+        <div class="slide-footer">2/8</div>
+    </div>
+
+    <!-- Slide 3: Vendor Summary -->
+    <div id="slide-3" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">2. Summary of Vendors Considered</h2>
+        
+        <div class="overflow-x-auto rounded-lg shadow-lg">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-marinedge-blue text-white">
+                    <tr>
+                        <th class="px-4 py-3 text-left text-sm font-semibold uppercase tracking-wider rounded-tl-lg">Sr.</th>
+                        <th class="px-6 py-3 text-left text-sm font-semibold uppercase tracking-wider">Vendor</th>
+                        <th class="px-6 py-3 text-left text-sm font-semibold uppercase tracking-wider">Testing Method</th>
+                        <th class="px-6 py-3 text-left text-sm font-semibold uppercase tracking-wider rounded-tr-lg">Quotation Ref.</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200 text-gray-700 text-base">
+                    <tr>
+                        <td class="px-4 py-3 font-medium">1</td>
+                        <td class="px-6 py-3">HEFT Testing Pvt. Ltd. – Opt 1</td>
+                        <td class="px-6 py-3">Steel Blocks</td>
+                        <td class="px-6 py-3">Internal Proposal</td>
+                    </tr>
+                    <tr class="bg-gray-50">
+                        <td class="px-4 py-3 font-medium">2</td>
+                        <td class="px-6 py-3">HEFT Testing Pvt. Ltd. – Opt 2</td>
+                        <td class="px-6 py-3">Water Bags</td>
+                        <td class="px-6 py-3">Internal Proposal</td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-3 font-medium">3</td>
+                        <td class="px-6 py-3">Arya Engineering & Cert. (AE&C)</td>
+                        <td class="px-6 py-3">Water Bags</td>
+                        <td class="px-6 py-3">Internal Proposal</td>
+                    </tr>
+                    <tr class="bg-marinedge-teal bg-opacity-10 font-bold">
+                        <td class="px-4 py-3 text-marinedge-teal">4</td>
+                        <td class="px-6 py-3 text-marinedge-blue">Cargo Gear Services (CGS)</td>
+                        <td class="px-6 py-3">Dead Weights (Steel) + Load Cell</td>
+                        <td class="px-6 py-3">CGS/QU/2526/0311</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="slide-footer">3/8</div>
+    </div>
+    
+    <!-- Slide 4: Key Technical Differentiators -->
+    <div id="slide-4" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">3. Technical Differentiators</h2>
+        
+        <div class="grid grid-cols-2 gap-8 h-full">
+            
+            <div class="flex flex-col">
+                <h3 class="text-2xl font-bold mb-3 text-marinedge-blue">Certification Credibility</h3>
+                <ul class="space-y-3 text-lg">
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">HEFT:</span> Form IV (Dock Safety) - <em>Local/National</em>
+                    </li>
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">AE&C:</span> LEEA (UK) - <em>International Grade</em>
+                    </li>
+                    <li class="p-3 bg-marinedge-teal bg-opacity-10 rounded-md shadow-md border-l-4 border-marinedge-teal font-medium">
+                        <span class="font-bold text-marinedge-teal">CGS (BEST):</span> <span class="text-marinedge-blue">IACS Approved Class Surveyor</span>
+                        <p class="text-sm text-gray-600 mt-1">
+                            Broadest Accreditations: ABS, BV, DNV, IRS, LR, NKK, RINA, DGFASLI.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="flex flex-col">
+                <h3 class="text-2xl font-bold mb-3 text-marinedge-blue">Mobilization & Completion Time</h3>
+                <ul class="space-y-3 text-lg">
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">HEFT (Steel):</span> 3 days (Mobilization) / ~3 days (Completion)
+                    </li>
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">HEFT (Water):</span> <span class="text-red-600 font-bold">25 days</span> (Longest Lead Time)
+                    </li>
+                    <li class="p-3 bg-marinedge-teal bg-opacity-10 rounded-md shadow-md border-l-4 border-marinedge-teal font-medium">
+                        <span class="font-bold text-marinedge-teal">AE&C / CGS:</span> Immediate to 3 days (Fastest Availability)
+                    </li>
+                </ul>
+                <div class="mt-8 p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+                    <p class="font-semibold text-yellow-800">All vendors are technically compliant with Test Load Capacity (250T - 275T).</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="slide-footer">4/8</div>
+    </div>
+
+    <!-- Slide 5: Key Commercial Differentiators -->
+    <div id="slide-5" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">4. Commercial Comparison (Key Metrics)</h2>
+        
+        <div class="grid grid-cols-2 gap-8 h-full">
+            
+            <div class="flex flex-col">
+                <h3 class="text-2xl font-bold mb-3 text-marinedge-blue">Total Project Cost (Incl. GST)</h3>
+                <p class="text-sm text-gray-600 mb-4">GST Rate is a key factor (5% vs 18%).</p>
+                <ul class="space-y-3 text-xl font-medium">
+                    <li class="flex justify-between p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span>AE&C:</span> <span class="text-blue-600">₹13,59,750</span>
+                    </li>
+                    <li class="flex justify-between p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span>HEFT (Steel):</span> <span class="text-blue-600">₹18,05,400</span>
+                    </li>
+                    <li class="flex justify-between p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span>HEFT (Water):</span> <span class="text-blue-600">₹27,14,000</span>
+                    </li>
+                    <li class="flex justify-between p-3 bg-marinedge-teal bg-opacity-10 rounded-md shadow-md border-l-4 border-marinedge-teal">
+                        <span class="font-bold text-marinedge-teal">CGS (LOWEST):</span> <span class="font-extrabold text-green-700">₹9,45,000</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="flex flex-col">
+                <h3 class="text-2xl font-bold mb-3 text-marinedge-blue">Risk & Flexibility (Standby / Advance)</h3>
+                <ul class="space-y-3 text-lg font-medium">
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">HEFT:</span> High Standby Charge (<span class="text-red-600">₹3,00,000/day</span>) + 60% Advance
+                    </li>
+                    <li class="p-3 bg-gray-50 rounded-md shadow-sm">
+                        <span class="font-bold">AE&C:</span> Best Payment Term (<span class="text-green-600">50% Advance</span>)
+                    </li>
+                    <li class="p-3 bg-marinedge-teal bg-opacity-10 rounded-md shadow-md border-l-4 border-marinedge-teal">
+                        <span class="font-bold text-marinedge-teal">CGS:</span> Lowest Standby Charge (<span class="text-green-700">₹35,000/day</span>)
+                        <p class="text-sm text-gray-600 mt-1">
+                            *Note: CGS requires 100% pre-payment.*
+                        </p>
+                    </li>
+                </ul>
+                <div class="mt-auto p-4 bg-red-50 rounded-lg border border-red-200">
+                    <p class="font-semibold text-red-800">HEFT's standby charges represent a significant commercial risk.</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="slide-footer">5/8</div>
+    </div>
+
+    <!-- Slide 6: Evaluation Summary -->
+    <div id="slide-6" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">5. Evaluation Summary</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xl">
+            
+            <div class="p-4 rounded-lg bg-green-50 shadow-md border border-green-200">
+                <div class="flex items-center mb-2">
+                    <span class="text-2xl text-green-600 mr-3">✅</span>
+                    <span class="font-bold text-gray-800">Lowest Commercial Offer</span>
+                </div>
+                <p class="font-semibold text-green-700">Cargo Gear Services (₹9.45 Lakh)</p>
+                <p class="text-sm text-gray-600">65% cheaper than the next lowest comparable option.</p>
+            </div>
+            
+            <div class="p-4 rounded-lg bg-green-50 shadow-md border border-green-200">
+                <div class="flex items-center mb-2">
+                    <span class="text-2xl text-green-600 mr-3">✅</span>
+                    <span class="font-bold text-gray-800">Certification & Accreditation</span>
+                </div>
+                <p class="font-semibold text-green-700">CGS</p>
+                <p class="text-sm text-gray-600">Multiple IACS & Govt. body approvals (ABS, DNV, LR, etc.)</p>
+            </div>
+            
+            <div class="p-4 rounded-lg bg-yellow-50 shadow-md border border-yellow-200">
+                <div class="flex items-center mb-2">
+                    <span class="text-2xl text-yellow-600 mr-3">⚠</span>
+                    <span class="font-bold text-gray-800">Payment Flexibility</span>
+                </div>
+                <p class="font-semibold text-yellow-700">AE&C (50% Advance) is better.</p>
+                <p class="text-sm text-gray-600">CGS requires 100% pre-payment, which is a point of negotiation.</p>
+            </div>
+            
+            <div class="p-4 rounded-lg bg-green-50 shadow-md border border-green-200">
+                <div class="flex items-center mb-2">
+                    <span class="text-2xl text-green-600 mr-3">✅</span>
+                    <span class="font-bold text-gray-800">Penalty / Delay Cost</span>
+                </div>
+                <p class="font-semibold text-green-700">CGS (₹35K/day)</p>
+                <p class="text-sm text-gray-600">Significantly lower risk compared to HEFT (₹300K/day).</p>
+            </div>
+
+            <div class="col-span-2 mt-4 text-center">
+                <p class="text-2xl font-semibold text-marinedge-blue">Conclusion: CGS offers the best balance of cost, international credibility, and low operational risk.</p>
+            </div>
+            
+        </div>
+        
+        <div class="slide-footer">6/8</div>
+    </div>
+    
+    <!-- Slide 7: Cost Ranking -->
+    <div id="slide-7" class="slide flex flex-col">
+        <h2 class="slide-header text-3xl">6. Cost Ranking (Total Cost Incl. Taxes)</h2>
+        
+        <div class="flex justify-center w-full">
+            <div class="w-2/3 overflow-x-auto rounded-lg shadow-xl">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-marinedge-blue text-white">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-lg font-semibold uppercase tracking-wider rounded-tl-lg">Rank</th>
+                            <th class="px-6 py-3 text-left text-lg font-semibold uppercase tracking-wider">Vendor</th>
+                            <th class="px-6 py-3 text-right text-lg font-semibold uppercase tracking-wider">Total Cost (₹)</th>
+                            <th class="px-6 py-3 text-right text-lg font-semibold uppercase tracking-wider rounded-tr-lg">Difference vs Lowest</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200 text-gray-800 text-xl">
+                        <tr class="bg-marinedge-teal bg-opacity-10 font-extrabold text-marinedge-blue">
+                            <td class="px-6 py-4">1st</td>
+                            <td class="px-6 py-4">Cargo Gear Services (CGS)</td>
+                            <td class="px-6 py-4 text-right text-green-700">₹9,45,000</td>
+                            <td class="px-6 py-4 text-right">–</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4">2nd</td>
+                            <td class="px-6 py-4">AE&C</td>
+                            <td class="px-6 py-4 text-right">₹13,59,750</td>
+                            <td class="px-6 py-4 text-right text-red-600">+₹4.14 Lakh (+44%)</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4">3rd</td>
+                            <td class="px-6 py-4">HEFT (Steel Blocks)</td>
+                            <td class="px-6 py-4 text-right">₹18,05,400</td>
+                            <td class="px-6 py-4 text-right text-red-600">+₹8.60 Lakh (+91%)</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4">4th</td>
+                            <td class="px-6 py-4">HEFT (Water Bags)</td>
+                            <td class="px-6 py-4 text-right">₹27,14,000</td>
+                            <td class="px-6 py-4 text-right text-red-600">+₹17.69 Lakh (+187%)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="slide-footer">7/8</div>
+    </div>
+
+    <!-- Slide 8: Recommendation -->
+    <div id="slide-8" class="slide flex flex-col justify-center bg-marinedge-blue">
+        <h2 class="text-4xl font-extrabold text-white mb-6 border-b-2 border-marinedge-teal pb-4">7. Final Recommendation</h2>
+        
+        <div class="bg-white p-8 rounded-xl shadow-2xl">
+            <h3 class="text-3xl font-bold text-marinedge-teal mb-4 flex items-center">
+                <svg class="w-8 h-8 mr-3 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M470.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L192 338.7 425.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg>
+                Award Contract to: Cargo Gear Services (India) Pvt. Ltd.
+            </h3>
+            
+            <div class="grid grid-cols-2 gap-x-10 gap-y-4 text-lg mb-6">
+                <div class="font-bold text-gray-700">Total Cost:</div>
+                <div class="text-2xl font-extrabold text-green-700">₹9,45,000 (Incl. GST)</div>
+                
+                <div class="font-bold text-gray-700">Mobilization Time:</div>
+                <div class="text-gray-900">3 Working Days</div>
+                
+                <div class="font-bold text-gray-700">Key Certification:</div>
+                <div class="text-gray-900">IACS Approved Class Surveyor</div>
+            </div>
+            
+            <h4 class="text-xl font-bold text-marinedge-blue mt-6 mb-2">Justification:</h4>
+            <ul class="list-disc list-inside space-y-2 text-base text-gray-800 ml-4">
+                <li>Lowest evaluated price with full technical compliance.</li>
+                <li>Strong international certification credibility and wide global approvals.</li>
+                <li>Significantly lower operational risk due to low standby charges (₹35K/day).</li>
+                <li>Proven experience in heavy load testing.</li>
+            </ul>
+        </div>
+        
+        <div class="slide-footer text-gray-300">8/8 | Technical & Commercial Evaluation</div>
+    </div>
+
+</div>
+
+<script>
+document.getElementById('download-ppt').addEventListener('click', function() {
+    // Create a new jsPDF instance
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({
+        orientation: 'landscape',
+        unit: 'px',
+        format: [1000, 562.5]
+    });
+    
+    // Get all slides
+    const slides = document.querySelectorAll('.slide');
+    
+    // Function to convert slide to image and add to PDF
+    function addSlideToPDF(slide, index) {
+        return new Promise((resolve) => {
+            html2canvas(slide, {
+                scale: 2,
+                useCORS: true,
+                allowTaint: true,
+                backgroundColor: '#ffffff'
+            }).then(canvas => {
+                const imgData = canvas.toDataURL('image/png');
+                
+                if (index > 0) {
+                    pdf.addPage();
+                }
+                
+                pdf.addImage(imgData, 'PNG', 0, 0, 1000, 562.5);
+                resolve();
+            });
+        });
+    }
+    
+    // Process each slide sequentially
+    async function generatePDF() {
+        for (let i = 0; i < slides.length; i++) {
+            await addSlideToPDF(slides[i], i);
+        }
+        
+        // Save the PDF
+        pdf.save('Marinedge-Crane-Testing-Evaluation.pdf');
+    }
+    
+    // Check if required libraries are loaded
+    if (typeof jsPDF !== 'undefined' && typeof html2canvas !== 'undefined') {
+        generatePDF();
+    } else {
+        // Load required libraries
+        const script1 = document.createElement('script');
+        script1.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+        script1.onload = function() {
+            const script2 = document.createElement('script');
+            script2.src = 'https://html2canvas.hertzen.com/dist/html2canvas.min.js';
+            script2.onload = generatePDF;
+            document.head.appendChild(script2);
+        };
+        document.head.appendChild(script1);
+    }
+});
+</script>
+
+</body>
+</html>
